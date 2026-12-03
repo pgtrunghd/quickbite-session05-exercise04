@@ -37,4 +37,6 @@ Script kiểm tra 4 backend healthy, bảng và khóa ngoại, kết nối datab
 
 ## Bằng chứng
 
-Các file trong homework/session_05/exercise_04 gồm trạng thái bảng trước khi chạy, danh sách bảng sau khi chạy, log Hibernate, trạng thái Compose và verification.txt. Ảnh chụp Terminal cần bổ sung tại `homework/session_05/exercise_04/table_generation.png`.
+Các file trong homework/session_05/exercise_04 gồm trạng thái bảng trước khi chạy, danh sách bảng sau khi chạy, log Hibernate, trạng thái Compose và verification.txt. Ảnh chụp Terminal thực tế do người dùng cung cấp, hiển thị đủ users, user_addresses và user_wallets trong quickbite_user_db:
+
+![Hibernate tự tạo 3 bảng](homework/session_05/exercise_04/table_generation.png)
