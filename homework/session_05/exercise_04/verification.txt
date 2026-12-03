@@ -1,0 +1,7 @@
+PASS: all four backend containers are running and healthy.
+PASS: quickbite_user_db contains user_addresses, user_wallets, users; HTTP endpoint confirms database connection.
+PASS: quickbite_restaurant_db contains restaurants; HTTP endpoint confirms database connection.
+PASS: quickbite_order_db contains orders; HTTP endpoint confirms database connection.
+PASS: quickbite_notification_db contains notifications; HTTP endpoint confirms database connection.
+PASS: user_addresses and user_wallets have foreign keys to users.
+PASS: test row remains after user-service restart with ddl-auto=update.

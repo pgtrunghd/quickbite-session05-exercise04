@@ -1,0 +1,8 @@
+             List of relations
+ Schema |      Name      | Type  |  Owner   
+--------+----------------+-------+----------
+ public | user_addresses | table | postgres
+ public | user_wallets   | table | postgres
+ public | users          | table | postgres
+(3 rows)
+

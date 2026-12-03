@@ -1,0 +1,5 @@
+NAME                                            IMAGE                                       COMMAND               SERVICE                  CREATED          STATUS                            PORTS
+quickbite-exercise04-quickbite-notification-1   quickbite-notification-service:exercise04   "java -jar app.jar"   quickbite-notification   39 seconds ago   Up 37 seconds (healthy)           0.0.0.0:18084->18084/tcp, [::]:18084->18084/tcp
+quickbite-exercise04-quickbite-order-1          quickbite-order-service:exercise04          "java -jar app.jar"   quickbite-order          39 seconds ago   Up 37 seconds (healthy)           0.0.0.0:18083->18083/tcp, [::]:18083->18083/tcp
+quickbite-exercise04-quickbite-restaurant-1     quickbite-restaurant-service:exercise04     "java -jar app.jar"   quickbite-restaurant     39 seconds ago   Up 37 seconds (healthy)           0.0.0.0:18082->18082/tcp, [::]:18082->18082/tcp
+quickbite-exercise04-quickbite-user-1           quickbite-user-service:exercise04           "java -jar app.jar"   quickbite-user           39 seconds ago   Up 7 seconds (health: starting)   0.0.0.0:18081->18081/tcp, [::]:18081->18081/tcp
